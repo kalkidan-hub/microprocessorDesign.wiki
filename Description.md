@@ -1,2 +1,2 @@
 # Start simple
-![the logic gate](https://digitaljs.tilk.eu/#4aea429239e1f0f988589d8f68ce6334a0a3090305f31eab60b5e91913e17985)
+![the logic gate](https://www.awesomescreenshot.com/image/38124831?init_open=true)
